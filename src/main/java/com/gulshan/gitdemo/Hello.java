@@ -8,6 +8,7 @@ public class Hello {
 
 	@GetMapping("/hi")
 	public String sayHi() {
-		return "Hi";
+		String name = "Gulshan";
+		return "Hi" + name;
 	}
 }
