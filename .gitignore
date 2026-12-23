@@ -1,0 +1,157 @@
+# ==================================================
+# Java
+# ==================================================
+
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+replay_pid*
+
+# ==================================================
+# Maven
+# ==================================================
+
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+.flattened-pom.xml
+
+# Maven Wrapper - KEEP THESE TRACKED
+# .mvn/wrapper/maven-wrapper.jar
+# .mvn/wrapper/maven-wrapper.properties
+# mvnw
+# mvnw.cmd
+
+# ==================================================
+# Eclipse IDE
+# ==================================================
+
+.metadata/
+.recommenders/
+.settings/
+.loadpath
+.project
+.classpath
+.factorypath
+.apt_generated/
+.springBeans
+.sts4-cache/
+bin/
+tmp/
+
+# ==================================================
+# IntelliJ IDEA
+# ==================================================
+
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# ==================================================
+# Visual Studio Code
+# ==================================================
+
+.vscode/
+.history/
+
+# ==================================================
+# NetBeans
+# ==================================================
+
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# ==================================================
+# Logs
+# ==================================================
+
+*.log
+logs/
+log/
+
+# ==================================================
+# Operating System
+# ==================================================
+
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Thumbs.db:encryptable
+Desktop.ini
+$RECYCLE.BIN/
+
+# ==================================================
+# Temporary Files
+# ==================================================
+
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+*.orig
+
+# ==================================================
+# Local Environment / Configuration
+# ==================================================
+
+.env
+.env.*
+!.env.example
+
+# Local application configuration
+application-local.properties
+application-local.yml
+application-dev-local.properties
+application-dev-local.yml
+
+# ==================================================
+# Security / Sensitive Files
+# ==================================================
+
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# ==================================================
+# Local Database / Runtime Files
+# ==================================================
+
+*.db
+*.sqlite
+*.sqlite3
+*.pid
+*.sock
+
+# ==================================================
+# Coverage / Test Reports
+# ==================================================
+
+coverage/
+jacoco.exec
+**/site/
+surefire-reports/
+failsafe-reports/
+
+# ==================================================
+# Generated Documentation
+# ==================================================
+
+/javadoc/
